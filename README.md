@@ -186,4 +186,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the tests, how to report a false refu
 
 MIT. See [LICENSE](LICENSE).
 
-Maintained by [TicketWave HQ](https://ticketwavehq.com), a UK company (Companies House 17143167).
+Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
