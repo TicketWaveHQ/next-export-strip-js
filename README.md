@@ -1,5 +1,8 @@
 # next-export-strip-js
 
+[![CI](https://github.com/TicketWaveHQ/next-export-strip-js/actions/workflows/ci.yml/badge.svg)](https://github.com/TicketWaveHQ/next-export-strip-js/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)](LICENSE)
+
 Remove the Next.js runtime from a static export when no page needs it, and refuse when one does.
 
 A Next.js app built with `output: 'export'` writes complete HTML for every page. It then adds the React runtime, the client router and a second copy of each page's content (the React Server Components payload) so that React can take the page over in the browser. If no page has a client component, all of that is downloaded, parsed and run without changing anything a visitor sees or can do. `next-export-strip-js` runs after `next build`, removes it, and leaves the HTML, CSS, images, fonts, structured data and your own scripts.
@@ -186,4 +189,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the tests, how to report a false refu
 
 MIT. See [LICENSE](LICENSE).
 
-Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
+Made and maintained by [Jordan Gilbert](https://ticketwavehq.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) at [TicketWave HQ](https://ticketwavehq.com/about), a UK company (Companies House 17143167).
